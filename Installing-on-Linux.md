@@ -27,14 +27,14 @@ Test the installation was succesful by running pdgui
 ```
 pdgui
 ```
-# Install the Examples
+# Install the Examples from GitHub
 
 To gain access to some examples install the complete package from GitHub and change directory to one of the examples.  There you can run a script to check the program is working properly.
 
 ```
 git clone https://github.com/JohnKendrick/PDielec.git
 cd PDielec/Examples/Castep/MgO
-pdui -script script.py
+pdgui -script script.py
 ```
 ## Known problems
 ### OpenGL
