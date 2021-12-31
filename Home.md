@@ -5,4 +5,5 @@ PDielec is a set of tools for taking the output of solid-state Density Function 
 The main documentation for the program can be found [here](https://johnkendrick.github.io/PDielec/).
 
 Instructions for installing on Linux systems are described [here](https://github.com/JohnKendrick/PDielec/wiki/Installing-on-Linux).
+
 Instructions for installing on Windows are described [here](https://github.com/JohnKendrick/PDielec/wiki/Installing-on-Windows).
