@@ -25,7 +25,7 @@ Test the installation was successful by running pdgui
 ```
 pdgui
 ```
-# Install the Examples
+# Install the Examples from GitHub
 
 To gain access to some examples install the complete package from GitHub and change directory to one of the examples.  There you can run a script to check the program is working properly.  To clone a copy of PDGui first of all install GitHub Desktop from [here](https://desktop.github.com/).  You will need to have a GitHub userid to use the Desktop.  Once GitHub Desktop is installed use your web browser to access PDielec on [GitHub](https://github.com/JohnKendrick/PDielec).  If you go to the "Code" button there should be an option to "Open with GitHub Desktop", select this and the GitHub Desktop program should prompt you to clone PDielec to a local directory Documents\GitHub\PDielec in your user area.
 
