@@ -1,3 +1,5 @@
+The following instructions should not require admin access to your PC.
+
 # Install Miniconda 
 
 It is recommended that the package be installed using conda and summary of how to do this is given below.
