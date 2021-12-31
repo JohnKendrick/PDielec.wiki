@@ -12,9 +12,9 @@ bash Miniconda3-latest-Linux-x86_64.sh
 
 Once miniconda is installed, log out and log back in again
 
-# Create a new conda environment and install PDielec
+# Install PDielec from conda-forge
 
-Create an new conda environment in which to install PDielec.  In the following example the environment is called pdielec and Python version 3.9 used.  
+Create an new conda environment in which to install PDielec.  In the following example the environment is called pdielec.  
 
 ```
 conda create -n pdielec
