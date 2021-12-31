@@ -31,6 +31,6 @@ To run an example open an anaconda shell from the start menu and type the follow
 
 ```
 conda activate pdielec
-cd C:\Users\UserName\Documents\Github\PDielec\Examples\Castep/MgO
+cd Documents\Github\PDielec\Examples\Castep\Na2SO42
 pdgui -script script.py
 ```
