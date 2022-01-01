@@ -45,8 +45,13 @@ There should now be a shortcut labelled "PDGui" which you need to right mouse cl
 %windir%\System32\cmd.exe "/K" %USERPROFILE%\miniconda3\Scripts\activate.bat %USERPROFILE%\miniconda3\envs\pdielec && pdgui && exit
 ```
 
-Under the Run: option change "Normal window" to "Minimised" and left click "Apply"
-If you want to change the icon associated with the shortcut you can do so by clicking on the "Change icon" button and selecting the icon of your choice.  There is an icon (infrared.ico) distributed with the GitHub installation which you can find in Documents\GitHub\PDielec\docs\_static\Figures.  Click on "Apply" followed by "OK" to complete the shortcut.
+For the "Run:" option change "Normal window" to "Minimised" 
+
+For the "Start in:" option put "%USERPROFILE" (without the quotation marks)and left click "Apply"
+
+If you want to change the icon associated with the shortcut you can do so by clicking on the "Change icon" button and selecting the icon of your choice.  There is an icon (infrared.ico) distributed with the GitHub installation which you can find in Documents\GitHub\PDielec\docs\_static\Figures.  
+
+Click on "Apply" followed by "OK" to complete the shortcut.
 
 Double clicking on the shortcut should the run a minimised Windows command shell and then shortly after a QT window containing the PDGui application should show.
 
