@@ -40,7 +40,7 @@ pdgui -script script.py
 
 To add a shortcut to your installation of PDGui, first of all create an initial shortcut to the "cmd" command on your desktop.  Right mouse click on the desktop and choose New/Shortcut.  Type "cmd" into the item location box and click on Next.  Change the name of the shortcut to "PDGui" and click on Finish.
 
-There should now be a shortcut labelled "PDGui" which you need to right mouse click on and select "Properties".  Under the Shortcut tab change the target to the following;
+There should now be a shortcut labelled "PDGui" which you need to right mouse click on and select "Properties".  Under the Shortcut tab change the target to the following (it is assumed that the conda environment is called pdielec);
 ```
 %windir%\System32\cmd.exe "/K" %USERPROFILE%\miniconda3\Scripts\activate.bat %USERPROFILE%\miniconda3\envs\pdielec && pdgui && exit
 ```
